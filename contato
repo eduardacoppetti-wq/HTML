@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato</title>
+<link rel="stylesheet" href="../css/estilo.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Contato</h1>
+
+<nav>
+<a href="../index.html">Início</a>
+<a href="sobre.html">Sobre</a>
+<a href="contato.html">Contato</a>
+</nav>
+
+</header>
+
+<main>
+
+<section>
+
+<h2>Fale Conosco</h2>
+
+<p>Email: focuslife@email.com</p>
+
+<p>Telefone: (00) 99999-9999</p>
+
+<h3>Links úteis</h3>
+
+<a href="https://brasilescola.uol.com.br" target="_blank">
+Brasil Escola
+</a>
+
+<br><br>
+
+<a href="https://www.todamateria.com.br" target="_blank">
+Toda Matéria
+</a>
+
+</section>
+
+</main>
+
+<footer>
+<p>Obrigado por visitar nosso site!</p>
+</footer>
+
+</body>
+</html>
