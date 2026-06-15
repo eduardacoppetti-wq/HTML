@@ -123,3 +123,12 @@ footer {
     color: white;
     transform: scale(1.03);
 }
+
+.image.png{
+    background-image: url(../imagens/image.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
